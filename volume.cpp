@@ -20,7 +20,7 @@ double calculate_volume(double h, double a1, double b1, double a2, double b2, do
     double V_frustum = (h / 3.0) * (A1 + sqrt(A1 * A2) + A2);
 
     // Dome is a hemisphere: h_dome = r (NOT r/2)
-    double h_dome = r;
+    double h_dome = r/2;
     double V_dome = M_PI * h_dome * h_dome * (3.0 * r - h_dome) / 3.0;
 
     return V_frustum + V_dome;
